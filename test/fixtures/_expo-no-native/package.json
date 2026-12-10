@@ -1,0 +1,8 @@
+{
+  "name": "example",
+  "private": true,
+  "dependencies": {
+    "expo": "~58.0.0",
+    "react-native": "0.85.2"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "expo-dynamic-example",
+  "private": true,
+  "dependencies": {
+    "expo": "55.0.0",
+    "react-native": "0.88.1"
+  }
+}

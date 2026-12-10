@@ -1,0 +1,39 @@
+---
+lockfileVersion: '9.0'
+
+importers:
+
+  .:
+    configDependencies: {}
+    packageManagerDependencies:
+      '@pnpm/exe':
+        specifier: 10.20.0
+        version: 10.20.0
+
+packages:
+
+  '@pnpm/exe@10.20.0':
+    resolution: {integrity: sha512-BBBB}
+
+---
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      react:
+        specifier: 19.2.0
+        version: 19.2.0
+      react-native:
+        specifier: 0.88.1
+        version: 0.88.1(@babel/core@7.28.0)(react@19.2.0)
+
+packages:
+
+  react-native@0.88.1:
+    resolution: {integrity: sha512-AAAA}

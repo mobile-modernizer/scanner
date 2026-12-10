@@ -1,0 +1,4 @@
+{
+  // module-resolver resolves bare names from these folders
+  "plugins": [["module-resolver", { "root": ["./src"] }]],
+}

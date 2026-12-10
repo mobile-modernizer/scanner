@@ -1,0 +1,4 @@
+intended:
+  - check: font-size-capped
+    where: 'src/b/**'
+    reason: 'Reason from the file in the app.'

@@ -1,0 +1,11 @@
+# Resolve react_native_pods.rb with node to allow for hoisting
+require Pod::Executable.execute_command('node', ['-p', 'require.resolve("react-native/scripts/react_native_pods.rb")']).strip
+
+# platform :ios, '9.0'
+platform :ios, '13.4' # min
+prepare_react_native_project!
+
+target 'App' do
+  config = use_native_modules!
+  puts "#{config}" # interpolation
+end

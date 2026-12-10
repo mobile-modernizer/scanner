@@ -1,0 +1,11 @@
+{
+  // The app's TypeScript settings.
+  "compilerOptions": {
+    "strict": true,
+    "baseUrl": ".",
+    "paths": {
+      /* the app's own folder */
+      "#/*": ["./src/*"], // shortened path
+    },
+  },
+}

@@ -1,0 +1,21 @@
+apply plugin: "com.android.application"
+
+android {
+    namespace "com.example.app"
+    compileSdk 36
+
+    flavorDimensions "device"
+    productFlavors {
+        tablet {
+            dimension "device"
+            targetSdkVersion 37
+        }
+    }
+
+    defaultConfig {
+        applicationId "com.example.app"
+        minSdkVersion 24
+        targetSdkVersion 36
+        versionCode 1
+    }
+}

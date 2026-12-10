@@ -1,0 +1,7 @@
+{
+  "name": "demo-two",
+  "private": true,
+  "devDependencies": {
+    "react-native": "0.86.2"
+  }
+}

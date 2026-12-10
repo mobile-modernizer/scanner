@@ -1,0 +1,4 @@
+intended:
+  - check: font-size-capped
+    where: 'src/App.tsx'
+    reason: 'Checked by hand: Label lets text grow on its own.'

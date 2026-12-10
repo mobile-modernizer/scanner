@@ -1,0 +1,7 @@
+intended:
+  - check: ios-scene-lifecycle-missing
+    where: "**"
+    reason: The scene life cycle comes with the next release.
+  - check: android-target-sdk
+    where: "**"
+    reason: The target SDK is raised with the next release.

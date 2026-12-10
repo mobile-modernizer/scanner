@@ -1,0 +1,4 @@
+intended:
+  - check: font-size-capped
+    where: 'Price.tsx'
+    reason: 'The price tag has a fixed height.'

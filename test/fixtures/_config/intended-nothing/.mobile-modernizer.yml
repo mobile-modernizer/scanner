@@ -1,0 +1,4 @@
+intended:
+  - check: ios-orientation-locked
+    where: 'ios/Gone/Info.plist'
+    reason: 'Portrait is essential for the camera screen.'

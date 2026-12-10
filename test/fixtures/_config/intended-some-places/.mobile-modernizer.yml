@@ -1,0 +1,4 @@
+intended:
+  - check: font-size-capped
+    where: 'src/a/**'
+    reason: 'Price tags have a fixed height.'

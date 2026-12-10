@@ -1,0 +1,26 @@
+{
+  "readOn": "2026-12-08",
+  "dates": [
+    { "id": "play-target-36", "store": "Google Play", "when": "since 31 August 2026",
+      "rule": "New apps and app updates must target API level 36 or higher. Existing apps must target API level 35 or higher to stay available to new users.",
+      "source": "https://support.google.com/googleplay/android-developer/answer/11926878" },
+    { "id": "play-16kb", "store": "Google Play", "when": "from 1 February 2027",
+      "rule": "App updates that do not support 16 KB memory page sizes can no longer be released. Applies to apps that target Android 15 (API level 35) or higher, on 64-bit devices.",
+      "source": "https://developer.android.com/guide/practices/page-sizes" },
+    { "id": "apple-sdk-27", "store": "App Store", "when": "from April 2027",
+      "rule": "Apps uploaded to App Store Connect must be built with the iOS 27 SDK or later and target iOS 15 or later.",
+      "source": "https://developer.apple.com/app-store/submitting/" },
+    { "id": "apple-scene", "store": "App Store", "when": "with the iOS 27 SDK (required for uploads from April 2027)",
+      "rule": "An app built with the iOS 27 SDK must use the UIKit scene life cycle; otherwise it does not launch.",
+      "source": "https://developer.apple.com/documentation/technotes/tn3187-migrating-to-the-uikit-scene-based-life-cycle" },
+    { "id": "apple-design-key", "store": "App Store", "when": "with the iOS 27 SDK (required for uploads from April 2027)",
+      "rule": "The system ignores UIDesignRequiresCompatibility in an app built with the iOS 27 SDK.",
+      "source": "https://developer.apple.com/documentation/BundleResources/Information-Property-List/UIDesignRequiresCompatibility" },
+    { "id": "play-adaptive", "store": "Google Play", "when": "from April 2027",
+      "rule": "Apps must meet Tier 3 of the adaptive app quality guidelines for foldables: fill the display without letterboxing or compatibility modes, keep state during rotation, folding and resizing, and support multi-window. Apps that do not can no longer publish or update.",
+      "source": "https://developer.android.com/blog/posts/google-play-adaptive-quality-standards" },
+    { "id": "play-target-37", "store": "Google Play", "when": "August 2027",
+      "rule": "New apps and app updates must target API level 37. At that target, orientation, resizability and aspect-ratio restrictions are ignored on displays wider than 600dp, and the opt-out of Android 16 is gone.",
+      "source": "https://developer.android.com/blog/posts/google-play-adaptive-quality-standards" }
+  ]
+}

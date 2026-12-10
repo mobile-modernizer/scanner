@@ -1,0 +1,2 @@
+# Pods for the Demo app.
+platform :ios, '16.0'

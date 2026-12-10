@@ -1,0 +1,3 @@
+textComponents:
+  - name: Label
+    from: "@acme/ui"

@@ -1,0 +1,22 @@
+{
+  "readOn": "2026-12-08",
+  "source": "https://repo1.maven.org/maven2/com/facebook/react/",
+  "what": "Smallest load-segment alignment of every arm64-v8a and x86_64 .so file in the release packages react-android and hermes-android",
+  "firstAligned": "0.77.0",
+  "oldestRead": "0.71.19",
+  "versions": [
+    { "version": "0.71.19", "aligned": false, "reactAndroid": { "sha256Prefix": "fd889610c59cf9d0", "arm64": "0 of 50", "x86_64": "0 of 50" }, "hermesAndroid": { "sha256Prefix": "8e2c792f0159f27b", "arm64": "0 of 1", "x86_64": "0 of 1" } },
+    { "version": "0.72.17", "aligned": false, "reactAndroid": { "sha256Prefix": "445425e8d0bdf30e", "arm64": "0 of 50", "x86_64": "0 of 50" }, "hermesAndroid": { "sha256Prefix": "a0f694a68cb419e8", "arm64": "0 of 1", "x86_64": "0 of 1" } },
+    { "version": "0.73.11", "aligned": false, "reactAndroid": { "sha256Prefix": "e0b9d7ce648fd3d8", "arm64": "0 of 56", "x86_64": "0 of 56" }, "hermesAndroid": { "sha256Prefix": "f7558f8646b7b0d4", "arm64": "0 of 1", "x86_64": "0 of 1" } },
+    { "version": "0.74.7", "aligned": false, "reactAndroid": { "sha256Prefix": "3bf37f7fc6c2e311", "arm64": "0 of 39", "x86_64": "0 of 39" }, "hermesAndroid": { "sha256Prefix": "f2b14f959bd9aed7", "arm64": "0 of 1", "x86_64": "0 of 1" } },
+    { "version": "0.75.5", "aligned": false, "reactAndroid": { "sha256Prefix": "d80ccad9329aa5b9", "arm64": "0 of 46", "x86_64": "0 of 46" }, "hermesAndroid": { "sha256Prefix": "3f7066d52cdaf009", "arm64": "0 of 1", "x86_64": "0 of 1" } },
+    { "version": "0.76.0", "aligned": false, "reactAndroid": { "sha256Prefix": "ce57d01ab360711f", "arm64": "0 of 6", "x86_64": "0 of 6" }, "hermesAndroid": { "sha256Prefix": "361c1c269772b6e4", "arm64": "0 of 1", "x86_64": "0 of 1" } },
+    { "version": "0.76.9", "aligned": false, "reactAndroid": { "sha256Prefix": "b6853fe90a3ede4c", "arm64": "0 of 6", "x86_64": "0 of 6" }, "hermesAndroid": { "sha256Prefix": "f6402b79715ab5a3", "arm64": "0 of 1", "x86_64": "0 of 1" } },
+    { "version": "0.77.0", "aligned": true, "reactAndroid": { "sha256Prefix": "e39ee9545dcd0055", "arm64": "6 of 6", "x86_64": "6 of 6" }, "hermesAndroid": { "sha256Prefix": "69a8e3ae22821614", "arm64": "1 of 1", "x86_64": "1 of 1" } },
+    { "version": "0.77.3", "aligned": true, "reactAndroid": { "sha256Prefix": "526bf40601bb3b7a", "arm64": "6 of 6", "x86_64": "6 of 6" }, "hermesAndroid": { "sha256Prefix": "977dd2f2c9d73096", "arm64": "1 of 1", "x86_64": "1 of 1" } },
+    { "version": "0.78.3", "aligned": true, "reactAndroid": { "sha256Prefix": "9fe2dd56d10977fb", "arm64": "6 of 6", "x86_64": "6 of 6" }, "hermesAndroid": { "sha256Prefix": "41b345a156f210f5", "arm64": "1 of 1", "x86_64": "1 of 1" } },
+    { "version": "0.79.7", "aligned": true, "reactAndroid": { "sha256Prefix": "17ce23f8c95fa0eb", "arm64": "6 of 6", "x86_64": "6 of 6" }, "hermesAndroid": { "sha256Prefix": "027f49d1ca14ed66", "arm64": "1 of 1", "x86_64": "1 of 1" } },
+    { "version": "0.80.3", "aligned": true, "reactAndroid": { "sha256Prefix": "580cf3073e1c8994", "arm64": "6 of 6", "x86_64": "6 of 6" }, "hermesAndroid": { "sha256Prefix": "d73549d709e4a480", "arm64": "1 of 1", "x86_64": "1 of 1" } },
+    { "version": "0.88.2", "aligned": true, "reactAndroid": { "sha256Prefix": "4713ca60c27a9c80", "arm64": "5 of 5", "x86_64": "5 of 5" }, "hermesAndroid": null }
+  ]
+}

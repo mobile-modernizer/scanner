@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Example",
+    "slug": "example",
+    "orientation": "portrait",
+    "ios": {
+      "supportsTablet": true
+    }
+  }
+}

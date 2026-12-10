@@ -1,0 +1,8 @@
+{
+  "name": "demo",
+  "private": true,
+  "dependencies": {
+    "react": "19.2.0",
+    "react-native": "0.88.1"
+  }
+}

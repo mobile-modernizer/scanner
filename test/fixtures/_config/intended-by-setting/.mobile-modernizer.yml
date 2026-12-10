@@ -1,0 +1,4 @@
+intended:
+  - check: large-screen-locked
+    where: 'android:screenOrientation'
+    reason: 'The scanner screen needs a fixed orientation.'

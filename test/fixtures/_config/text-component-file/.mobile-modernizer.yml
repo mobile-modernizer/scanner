@@ -1,0 +1,3 @@
+textComponents:
+  - name: Text
+    from: src/components/Typography

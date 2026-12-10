@@ -1,0 +1,4 @@
+node_modules/
+dist/
+mm-scanner-report/
+.claude/

@@ -1,0 +1,4 @@
+# Test fixtures whose exact bytes matter: never convert line endings.
+test/fixtures/_parse/src/bom-crlf.js -text
+test/fixtures/_ios-binary-plist/ios/App/Info.plist binary
+test/fixtures/_locks/bun-binary/bun.lockb binary

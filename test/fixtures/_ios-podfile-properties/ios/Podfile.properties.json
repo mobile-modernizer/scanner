@@ -1,0 +1,8 @@
+{
+  "expo.jsEngine": "hermes",
+  "newArchEnabled": "false",
+  "ios.deploymentTarget": "15.1",
+  "apple.privacyManifestAggregationEnabled": true,
+  "buildCacheSize": 3,
+  "nested": { "newArchEnabled": "true" }
+}

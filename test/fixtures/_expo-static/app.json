@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Example",
+    "slug": "example",
+    "orientation": "portrait",
+    "ios": {
+      "supportsTablet": true,
+      "requireFullScreen": true
+    },
+    "android": {
+      "package": "com.example.app"
+    },
+    "plugins": [
+      "expo-router",
+      ["expo-build-properties", { "android": { "targetSdkVersion": 36 } }]
+    ]
+  }
+}

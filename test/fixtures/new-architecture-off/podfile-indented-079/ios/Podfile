@@ -1,0 +1,16 @@
+require Pod::Executable.execute_command('node', ['-p', 'require.resolve("react-native/scripts/react_native_pods.rb")']).strip
+
+if ENV['LEGACY'] == '1'
+  ENV['RCT_NEW_ARCH_ENABLED'] = '0'
+end
+platform :ios, min_ios_version_supported
+prepare_react_native_project!
+
+target 'App' do
+  config = use_native_modules!
+
+  use_react_native!(
+    :path => config[:reactNativePath],
+    :app_path => "#{Pod::Config.instance.installation_root}/.."
+  )
+end

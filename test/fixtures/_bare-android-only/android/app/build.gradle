@@ -1,0 +1,14 @@
+apply plugin: "com.android.application"
+
+android {
+    namespace "com.example.app"
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "com.example.app"
+        minSdkVersion 24
+        // targetSdkVersion 30 is an old value kept in a comment.
+        targetSdkVersion 36
+        versionCode 1
+    }
+}

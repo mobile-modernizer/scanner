@@ -1,0 +1,8 @@
+{
+  "name": "example",
+  "private": true,
+  "dependencies": {
+    "react-native-orientation-locker": "1.7.0",
+    "react-native": "0.88.1"
+  }
+}

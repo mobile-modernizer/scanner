@@ -1,0 +1,4 @@
+intended:
+  - check: font-size-capped
+    where: 'src/**'
+    reason: 'Reason from the file given on the command line.'

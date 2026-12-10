@@ -1,0 +1,7 @@
+{
+  "name": "android-variable",
+  "private": true,
+  "dependencies": {
+    "react-native": "0.88.1"
+  }
+}
